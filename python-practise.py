@@ -55,4 +55,21 @@ print(f"{name} is {age}")
 print(name, "is", age)
 #Build the same sentence using + and str().
 print(name + " is " +str(age))
-
+#Print Age: 25 using comma-separated values.
+Age=25
+print("Age: ", str(25))
+#Print pi rounded to 2 decimal places using an f-string.
+pi = 3.14357
+print(f"{pi:.2f}")
+#Print 1250000 with thousands separators.
+n = 1250000
+print(f"{n:,}")
+#Print 0.256 as a percentage with one decimal place.
+x=0.265
+print(f"{x:.1%}")
+#Print an empty line between two messages.
+print("hello")
+print()
+print("world")
+#Print this 3 × 3 star pattern using a single print() statement:
+print("***\n***\n***")
