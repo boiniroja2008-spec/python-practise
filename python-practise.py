@@ -73,3 +73,40 @@ print()
 print("world")
 #Print this 3 × 3 star pattern using a single print() statement:
 print("***\n***\n***")
+# Create variables for your name, age, height, and student status.
+name="roja"
+age=18
+height=5.2
+is_student=True
+print(name)
+print(age)
+print(height)
+print(is_student)
+#Can you change the value of a variable after creating it?
+age = 18
+age = 19
+print(age)
+#Assign 1, 2, 3 to x, y, z in one line 
+a,b,c=1,2,3
+print(a,b,c)
+#Assign the value 0 to three variables in one line
+a=b=c=0
+print(a,b,c)
+#Swap two variables without a temp variable
+a=2
+b=3
+a,b=b,a
+print(a,b)
+#Unpack a 2-element list into two variables
+a, b = [10, 20]
+print(a, b)
+#Unpack a 3-item list of fruits into three names
+a,b,c=["appple","mango","kiwi"]
+print(a,b,c)
+#Assign name and age together from two values 
+name,age="roja",18
+print(name,age)
+#Print a sentence mixing text and two variables via f-string
+name="roja"
+age=18
+print(f"my name is {name} and i am {age}")
