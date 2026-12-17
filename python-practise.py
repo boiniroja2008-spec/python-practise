@@ -110,3 +110,38 @@ print(name,age)
 name="roja"
 age=18
 print(f"my name is {name} and i am {age}")
+#Create an int, a float, and a complex number; print each type
+print(type(9))
+print(type(33.6))
+print(type(3+6j))
+#Show that Python ints have no overflow (2**100).
+print(2 ** 100)
+#Use underscores directly inside the number.
+number=123_123_123
+print(number)
+#Predict 7/2, 7//2, 7%2, 7**2.
+print(7/2)
+print(7//2)
+print(7%2)
+print(7**2)
+#Check if a number is even using %.
+print(10 % 2 == 0)
+#Use .real and .imag.
+n = 2+3j
+print(n.real)
+print(n.imag)
+#Write a 3-line string using triple quotes.
+text = """Hello
+I am Roja
+I live in Hyderabad"""
+print(text)
+#index the first and last character of a string
+name = "Python"
+print(name[0])
+print(name[-1])
+#Slice the first three characters of 'Python'.
+x="python"
+print(x[0:3])
+#Slice the first three characters of 'Python'.
+x="python"
+print(x[::-1])
