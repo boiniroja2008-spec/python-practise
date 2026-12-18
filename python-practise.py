@@ -145,3 +145,32 @@ print(x[0:3])
 #Slice the first three characters of 'Python'.
 x="python"
 print(x[::-1])
+#split 'a,b,c' on commas.
+x="a,b,c"
+print(x.split(","))
+#Write four comparisons using these operators and check whether the result is True or False.
+a = 10 > 5
+b = 4 < 2
+c = 5 == 5
+d = 7 != 3
+print(a)
+print(b)
+print(c)
+print(d)
+#Count the True values in a list using sum().
+x=[True,False,True]
+print(sum(x))
+#Create a None variable and test it using is None.
+x=None
+print(x is None)
+#Show a function with no return statement gives None.
+def my_function():
+    print(5)
+my_function()
+#Compute the average of three test scores and print it with 2 decimal places.
+a = 2
+b = 3
+c = 5
+total = a + b + c
+average = total / 3
+print(f"Average: {average:.2f}")
