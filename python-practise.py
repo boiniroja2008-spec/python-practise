@@ -174,3 +174,10 @@ c = 5
 total = a + b + c
 average = total / 3
 print(f"Average: {average:.2f}")
+#Create a list of three fruits and print the first fruit.
+x = ["orange", "apple", "kiwi"]
+print(x[0])
+#Create a tuple containing two coordinates and show that it cannot be changed.
+coordinates = (10, 20)
+print(coordinates)
+print(coordinates[0])
