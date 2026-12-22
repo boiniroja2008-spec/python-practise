@@ -42,3 +42,17 @@ print(int(False))
 #onvert the binary string '101' into a decimal integer using int().
 x=int('101',2)
 print(str(x))
+#Convert the hexadecimal string 'ff' into a decimal integer using int().
+x=int('ff',16)
+print(x)
+#Convert the number 7 into:A float,A string
+x=7
+print(float(x))
+print(str(x))
+#Cast the list [1, 2, 3] to a string.
+list=[1,2,3]
+print(str(list))
+#Cast 3.999999 to:An integer using int(),A rounded number using round().
+x=3.999999
+print(int(x))
+print(round(x))
