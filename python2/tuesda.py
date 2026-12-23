@@ -23,3 +23,43 @@ print(s[::2])
 #Reverse "Python" using slicing.
 x='python'
 print(x[::-1])
+#Check whether "Consistency" is a palindrome using slicing.
+x = 'consistency'
+print(x[::-1])
+print(x == x[::-1])
+#
+x = "Hello"
+print(x[0:100])
+#extract the middle 3 characters of a 7-character string.
+x='python3'
+print(x[2:5])
+#ind the position of @, then slice the string from the character after it.
+email="user@email.com"
+print(email.find('@'))
+print(email[4:])
+#Print every 3rd character of "abcdefghij".
+x="abcdefghij"
+print(x[::3])
+#Reverse only the first 5 characters of a string.
+x='trishika'
+print(x[:5])
+print(x[::-1])
+x=(x[:5][::-1])+x[5:]
+print(x)
+#Extract the file extension from:
+file="report.pdf"
+print(file.rfind('.'))
+#Slice a string using a negative start and negative stop.
+x = "Programming"
+print(x[-2:-6])
+#Get the first half and second half of an even-length string.
+x = "Python"
+print(len(x)//2)
+print(x[:3])
+print(x[3:])
+#Reverse a string in steps of 2 using slicing.
+x='trishika'
+print(x[::-2])
+#Write a slice that extracts every character except the first and last.
+x = "Programming"
+print(x[1:10])

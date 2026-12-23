@@ -14,10 +14,3 @@ print(bool("0"),bool(0.0),bool([0]),bool(None))
 #6
 print(int(7.99), int("12") +3, "12" +"3",float(4))
 #7
-count=0
-def add():
-    global count
-    count += 5
-add()
-add()
-print(count,type(count/2))
