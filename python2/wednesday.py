@@ -24,4 +24,19 @@ x+='thon'
 print(x)
 #Fix 'Score: ' + 90 using str() or an f-string.
 score=90
-print('Score: ' +str(score))
+print('Score: ' +str(score))    
+#Build Asha is 25 in three ways
+name = "Asha"
+age = 25
+# f-string
+print(f"{name} is {age}")
+# format()
+print("{} is {}".format(name, age))
+# % formatting
+print("%s is %d" % (name, age))
+#Format 3.14159 to 1 decimal place
+x = 3.14159
+print(f"{x:.1f}")
+#Format 1000000 with commas
+x = 1000000
+print(f"{x:,}")
